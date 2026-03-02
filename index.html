@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galerie Produits – Responsive & Clair/Foncé</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Nos Produits</h1>
+      <div class="header-actions" style="display:flex;align-items:center;gap:0.6rem;">
+        <button id="cliquer" class="btn">Cliquer</button>
+        <span id="click-count" aria-live="polite">0</span>
+        <button class="theme-toggle" aria-label="Changer de thème">☀️</button>
+      </div>
+    </header>
+
+    <div class="gallery">
+
+      <div class="product-card">
+        <div class="product-image-container">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80" alt="Canapé moderne" class="product-image">
+        </div>
+        <div class="product-info">
+          <h2 class="product-title">Canapé Modulaire Oslo</h2>
+          <div class="product-price">849 000 FCFA</div>
+          <p class="product-description">Design scandinave, tissu velours anti-taches, structure en bois massif. Livraison gratuite à Dakar.</p>
+          <button class="btn">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-container">
+          <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=800&q=80" alt="Table basse" class="product-image">
+        </div>
+        <div class="product-info">
+          <h2 class="product-title">Table Basse Japandi</h2>
+          <div class="product-price">289 000 FCFA</div>
+          <p class="product-description">Bois de frêne naturel et plateau en verre fumé. Pièce signature minimaliste.</p>
+          <button class="btn">Voir le produit</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-container">
+          <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=800&q=80" alt="Fauteuil" class="product-image">
+        </div>
+        <div class="product-info">
+          <h2 class="product-title">Fauteuil Lounge Velvet</h2>
+          <div class="product-price">395 000 FCFA</div>
+          <p class="product-description">Assise très confortable, dossier inclinable, pieds laiton brossé.</p>
+          <button class="btn">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image-container">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80" alt="Lampe" class="product-image">
+        </div>
+        <div class="product-info">
+          <h2 class="product-title">Lampe Arc Dorée</h2>
+          <div class="product-price">465 000 FCFA</div>
+          <p class="product-description">Style mid-century modern, hauteur réglable, ampoule LED incluse.</p>
+          <button class="btn">Ajouter au panier</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
